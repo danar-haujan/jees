@@ -1,6 +1,6 @@
-import { Component } from './component.js';
-import { Navbar } from './component/Navbar.js';
-import { Footer } from './component/footer.js';
+import { Component } from '../component/component.js';
+import { Navbar } from '../component/navbar.js';
+import { Footer } from '../component/footer.js';
 
 export class HomePages extends Component{
     render(){
