@@ -1,16 +1,16 @@
 import { Component } from "./component.js";
 
 export class Navbar extends Component {
-    render() {
-        const { namaSekolah } = this.props;
+  render() {
+    const { namaSekolah } = this.props;
 
-        return `
+    return `
         <nav>
             <h2>${namaSekolah}</h2>
             <a href="#/home">Home</a>
             <a href="#/about">About</a>
             <a href="#/kontak">Kontak</a>
-        
+        </nav>
         `;
-    }
+  }
 }
